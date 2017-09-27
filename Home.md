@@ -11,8 +11,12 @@ LLDB: Android Studio 上面调试本地代码的工具。
 
 
 
-
-
+Name :              javah
+Description :       javah
+Tool settings
+Program:       $JDKPath$\bin\javah
+Parameters:    -d $ModuleFileDir$\src\main\jni -jni $FileClass$
+Working directory:       $ModuleFileDir$\build\intermediates\classes\debug
 
 
 
