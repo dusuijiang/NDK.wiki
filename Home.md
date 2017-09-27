@@ -7,9 +7,7 @@ LLDB: Android Studio 上面调试本地代码的工具。
 点击 SDK Tools 选项卡
 勾选 LLDB，CMake 和 NDK ，然后安装 
 
-
-
-
+(images／aaaa.jpeg)
 
 Name :              javah
 Description :       javah
